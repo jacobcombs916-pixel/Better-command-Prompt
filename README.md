@@ -9,4 +9,4 @@ And,
 2. if you find the script annoying while your trying to type "**CMD**", Press "**ctrl + alt + c**"- If you want it back Press "**ctrl + alt + c**"
 
 
-3. when you type in **CMD** it will run _Better CMD.bat_
+3. when you type in **CMD** it will run _Better CMD.bat_.
